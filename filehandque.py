@@ -1,0 +1,18 @@
+file = open("data.txt","w")
+# file.write("My name is samiksha")
+# file.close()
+# file = open("data.txt","r")
+# data = file.read()
+# # print(data[::-1])
+# print(len(data))
+# print(data.replace("samiksha","raunak"))
+
+file.write("hum aapke hai kaun \n")
+file.write("Hum saath saath hai \n")
+file.write("vivah")
+file = open("data.txt","r")
+data = file.read()
+print(data.replace(" ",""))
+# print(data[0:10])
+
+file.close()
