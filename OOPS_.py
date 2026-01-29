@@ -49,3 +49,21 @@ class Account():
 s1 = Account(10000)
 s1.deposit(500)
 print(s1.get_balance())
+#ABSTRACTION--------------------------------------------------------------------------
+# class Payment:
+#     def pay(self,amount):
+#         pass
+# class UPI(Payment):
+#     def pay(self, amount):
+#         print("paid using upi:",amount)
+# class Card(Payment):
+#     def pay(self, amount):
+#         print("paid using card:",amount)
+# class Cash(Payment):
+#     def pay(self, amount):
+#         print("paid using cash:",amount)
+        
+        
+# obj = UPI()
+# obj = Card()
+# obj.pay(12)
